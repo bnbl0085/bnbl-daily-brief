@@ -1,0 +1,502 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>주식회사 비앤비엘 · 건강기능식품, 건강식품 제조 및 OEM/ODM 데일리 브리핑 · 12월 18일</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 레이아웃: 휴대폰 기준 단일 칼럼(최대 720px). 숫자 요약판 -> 핵심 3 -> 마감 타임라인 -> 분야 분포 -> 분야별 카드 -> 기획 -> 출처 */
+:root{
+  --bg:#eef2f2; --surface:#ffffff; --sunken:#e6ecec; --line:#d6dfdf;
+  --fg:#132227; --muted:#52646a; --faint:#8a9a9f;
+  --accent:#0b6e66; --accent-ink:#ffffff; --accent-soft:#dcf0ec;
+  --hero:#0d3b3a; --hero-fg:#eaf6f4; --hero-muted:#9cc7c1;
+  --c-off:#1f8a52; --c-press:#2f64c0; --c-sns:#b9770c;
+  --due:#b3261e; --due-soft:#fbe6e3; --warn-soft:#fff1d6; --warn:#8a5a00;
+  --f-head:"IBM Plex Sans KR","Noto Sans KR","Malgun Gothic",sans-serif;
+  --f-body:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e1617; --surface:#162123; --sunken:#1c2a2c; --line:#283a3d;
+  --fg:#e3eced; --muted:#a0b2b6; --faint:#6f8287;
+  --accent:#4cc3b5; --accent-ink:#06211f; --accent-soft:#143330;
+  --hero:#0a2e2c; --hero-fg:#e3f4f1; --hero-muted:#8fbdb6;
+  --c-off:#33a064; --c-press:#5585d8; --c-sns:#b98024;
+  --due:#ff8b82; --due-soft:#3b1c1a; --warn-soft:#3a2b10; --warn:#f2c46b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1617; --surface:#162123; --sunken:#1c2a2c; --line:#283a3d;
+  --fg:#e3eced; --muted:#a0b2b6; --faint:#6f8287;
+  --accent:#4cc3b5; --accent-ink:#06211f; --accent-soft:#143330;
+  --hero:#0a2e2c; --hero-fg:#e3f4f1; --hero-muted:#8fbdb6;
+  --c-off:#33a064; --c-press:#5585d8; --c-sns:#b98024;
+  --due:#ff8b82; --due-soft:#3b1c1a; --warn-soft:#3a2b10; --warn:#f2c46b; color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16.5px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:720px;margin:0 auto;padding-block:0 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:30px}
+a{color:var(--accent)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;margin:0;line-height:1.35}
+svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.num{font-family:var(--f-head);font-variant-numeric:tabular-nums}
+
+/* 히어로 + 숫자 요약판 */
+.hero{background:var(--hero);color:var(--hero-fg);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-block:28px 22px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));border-radius:0 0 22px 22px;display:flex;flex-direction:column;gap:18px}
+.hero .eyebrow{font-size:13px;letter-spacing:.08em;color:var(--hero-muted)}
+.hero .brand{display:flex;flex-direction:column;gap:3px;margin-bottom:12px}
+.hero .brand .tag{align-self:flex-start;max-width:100%;font-size:12.5px;letter-spacing:.02em;color:var(--hero-muted);line-height:1.5;word-break:keep-all}
+.hero .brand .co{font-size:19px;font-weight:700;letter-spacing:-.01em;color:var(--hero-fg)}
+.hero .brand .what{font-size:13.5px;line-height:1.5;color:var(--hero-fg);opacity:.9;word-break:keep-all;padding-top:8px;margin-top:6px;border-top:1px solid color-mix(in srgb,var(--hero-muted) 35%,transparent)}
+.hero h1{font-size:27px;font-weight:700}
+.hero .meta{font-size:13.5px;color:var(--hero-muted)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.kpi{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 12px 10px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.kpi .v{font-size:30px;font-weight:700;line-height:1.1}
+.kpi .v small{font-size:15px;font-weight:500;margin-left:2px}
+.kpi .k{font-size:12.5px;color:var(--hero-muted);line-height:1.4}
+.kpi.alert .v{color:#ffb4ab}
+
+nav.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);margin-inline:-4px;margin-top:-12px;padding:8px 4px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:none;text-decoration:none;color:var(--fg);font-size:14.5px;padding:6px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+
+section{display:flex;flex-direction:column;gap:14px;scroll-margin-top:60px}
+.sh{display:flex;align-items:center;gap:10px}
+.sh .ic{width:38px;height:38px;border-radius:11px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;flex:none}
+.sh h2{font-size:21px}
+.sh .count{margin-left:auto;font-size:13.5px;color:var(--muted)}
+
+/* 핵심 3 */
+.top3{display:flex;flex-direction:column;gap:12px}
+.t3{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 14px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;align-items:start}
+.t3 .n{grid-row:span 3;font-family:var(--f-head);font-size:34px;font-weight:700;color:var(--accent);line-height:1;text-align:center}
+.t3 .cat{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted)}
+.t3 .cat svg.i{width:16px;height:16px}
+.t3 b{font-family:var(--f-head);font-size:18.5px;line-height:1.4}
+.t3 p{margin:0;color:var(--muted);font-size:15.5px}
+
+/* 차트 공통 */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.axis{position:relative;height:18px;font-size:11.5px;color:var(--faint);margin-left:0}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.axis span:first-child{transform:none}
+.axis span:last-child{transform:translateX(-100%)}
+
+/* 마감 타임라인 */
+.tl{display:flex;flex-direction:column;gap:14px}
+.tl-row{display:flex;flex-direction:column;gap:5px}
+.tl-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.tl-top .l{font-size:15px;line-height:1.5;min-width:0}
+.tl-top .d{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.track{position:relative;height:26px;background:var(--sunken);border-radius:7px;overflow:hidden}
+.track .fill{position:absolute;inset:0 auto 0 0;border-radius:7px;background:linear-gradient(90deg,var(--due) 0%,color-mix(in srgb,var(--due) 55%,var(--surface)) 100%);transform-origin:left center;min-width:56px;display:flex;align-items:center;justify-content:flex-end;padding-right:8px}
+.track .fill b{font-family:var(--f-head);font-size:13px;color:#fff;font-variant-numeric:tabular-nums}
+.track.far .fill{background:linear-gradient(90deg,var(--accent) 0%,color-mix(in srgb,var(--accent) 55%,var(--surface)) 100%)}
+.track.far .fill b{color:var(--accent-ink)}
+.track.past .fill{background:var(--faint)}
+
+/* 분야 분포 */
+.dist{display:flex;flex-direction:column;gap:10px}
+.dist a{display:grid;grid-template-columns:86px minmax(0,1fr) 40px;gap:10px;align-items:center;text-decoration:none;color:var(--fg);font-size:14.5px}
+.bar{display:flex;gap:2px;height:20px}
+.bar i{display:block;height:100%;border-radius:4px;transform-origin:left center}
+.bar .off{background:var(--c-off)}.bar .press{background:var(--c-press)}.bar .sns{background:var(--c-sns)}
+.dist .c{font-size:13.5px;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+
+/* 소식 카드 */
+article.item{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 16px;display:flex;flex-direction:column;gap:11px;min-width:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px}
+.tag{padding:2px 9px;border-radius:999px;font-weight:700;border:1px solid currentColor}
+.tag.off{color:var(--c-off)}.tag.press{color:var(--c-press)}.tag.sns{color:var(--c-sns)}
+.tag.flag{border-color:transparent;background:var(--due-soft);color:var(--due);font-weight:500}
+.tags .date{color:var(--muted);font-variant-numeric:tabular-nums}
+article.item h3{font-size:19px;font-weight:700}
+.lead{margin:0;font-size:16.5px}
+.meter{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--muted)}
+.lv{display:inline-flex;align-items:center;gap:6px}
+.lv .bars{display:inline-flex;gap:3px;align-items:flex-end}
+.lv .bars i{width:6px;border-radius:2px;background:var(--line)}
+.lv .bars i:nth-child(1){height:8px}.lv .bars i:nth-child(2){height:12px}.lv .bars i:nth-child(3){height:16px}
+.lv[data-l="1"] .bars i:nth-child(-n+1),.lv[data-l="2"] .bars i:nth-child(-n+2),.lv[data-l="3"] .bars i{background:var(--accent)}
+.lv[data-l="3"] .bars i{background:var(--due)}
+.lv b{color:var(--fg);font-weight:700}
+.who{display:inline-flex;flex-wrap:wrap;gap:4px}
+.who span{background:var(--sunken);color:var(--fg);padding:1px 8px;border-radius:6px;font-size:12.5px}
+.pts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.pts li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:8px;font-size:15.5px}
+.pts li::before{content:"";width:7px;height:7px;border-radius:2px;background:var(--accent);margin-top:.62em}
+.impact{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15.5px;display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px}
+.impact svg.i{color:var(--accent);margin-top:2px}
+.impact strong{display:block;font-family:var(--f-head);font-size:12.5px;letter-spacing:.05em;color:var(--accent)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{font-size:13.5px;text-decoration:none;padding:6px 12px;border-radius:9px;border:1px solid var(--line);background:var(--bg)}
+.links a::after{content:" \2197"}
+.empty{background:var(--sunken);border-radius:12px;padding:14px 16px;color:var(--muted);font-size:15px;margin:0}
+.note{font-size:13.5px;color:var(--muted);margin:0}
+
+/* 제품기획 */
+.idea-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.idea-grid div{background:var(--sunken);border-radius:10px;padding:9px 11px;min-width:0}
+.idea-grid div.wide{grid-column:1/-1}
+.idea-grid dt{font-size:12px;color:var(--muted);letter-spacing:.03em}
+.idea-grid dd{margin:0;font-size:15px;line-height:1.55}
+.idea-grid div.warn{background:var(--warn-soft)}
+.idea-grid div.warn dt{color:var(--warn)}
+.idea-grid div.mkt{background:#e8f1fb;border-left:4px solid #0068B7}
+.idea-grid div.mkt dt{color:#0068B7;font-weight:700}
+.idea-grid div.mkt dd{font-weight:600}
+
+details.src{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+details.src summary{cursor:pointer;font-family:var(--f-head);font-weight:700;font-size:16.5px}
+details.src ol{margin:12px 0 0;padding-left:1.3em;font-size:13.5px;display:flex;flex-direction:column;gap:6px}
+footer{font-size:12.5px;color:var(--muted);text-align:center;line-height:1.7}
+
+/* 모션: 로드 시 한 번 떠오르기 + 막대 자라기 */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.anim{animation:rise .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*70ms)}
+.grow{animation:grow .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.25s + var(--i,0)*90ms)}
+@media (prefers-reduced-motion:reduce){.anim,.grow{animation:none}html{scroll-behavior:auto}}
+
+/* PDF 받기 버튼 */
+.pdfbtn{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin-top:10px;padding:7px 14px;border-radius:999px;background:var(--hero-fg);color:var(--hero);font-size:14px;font-weight:700;text-decoration:none}
+.pdfbtn svg.i{width:18px;height:18px}
+
+/* 인쇄·PDF: 모션 끄고, 바로가기·버튼 숨기고, 카드가 쪽 경계에서 잘리지 않게 */
+@media print{
+  @page{size:A4;margin:12mm 10mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .anim,.grow{animation:none!important}
+  nav.toc,.pdfbtn,body::before{display:none!important}
+  html{scroll-behavior:auto}
+  body{font-size:15px;background:#fff}
+  .wrap{max-width:none;gap:20px;padding:0}
+  .hero{margin-inline:0;border-radius:16px}
+  .links a{background:#fff}
+  article.item,.t3,.tl-row,.dist a,.idea-grid div{break-inside:avoid}
+  .sh{break-after:avoid}
+  .links a::after{content:""}
+}
+
+@media (max-width:480px){
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero h1{font-size:24px}
+  .dist a{grid-template-columns:72px minmax(0,1fr) 34px}
+  .idea-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style></head><body><div class="wrap">
+<header class="hero">
+<div class="anim" style="--i:0"><div class="brand"><span class="tag">건강기능식품, 건강식품 제조, OEM/ODM 전문기업</span><span class="co">주식회사 비앤비엘</span><span class="what">건강기능식품, 건강식품 제조 및<br>OEM/ODM 관련 데일리 브리핑</span></div>
+<h1>12월 18일 금요일</h1>
+<div class="meta">2026-12-18 10:08 KST 작성 · 출처 10곳 확인</div>
+<a class="pdfbtn" href="2026-12-18.pdf" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>PDF 받기</a></div>
+<div class="kpis">
+<div class="kpi anim" style="--i:1"><div class="v num"><span data-count="12">12</span><small>건</small></div><div class="k">오늘 정리한 소식</div></div>
+<div class="kpi anim" style="--i:2"><div class="v num"><span data-count="3">3</span><small>건</small></div><div class="k">정부·공공기관 발표</div></div>
+<div class="kpi anim" style="--i:3"><div class="v num"><span data-count="2">2</span><small>건</small></div><div class="k">예고 단계 소식</div></div>
+<div class="kpi anim alert" style="--i:4"><div class="v num">D-<span data-count="4">4</span></div><div class="k">가장 가까운 마감</div></div>
+</div></header>
+<nav class="toc" aria-label="바로가기"><a href="#top3">핵심 3</a><a href="#due">마감</a><a href="#dist">한눈에</a>
+<a href="#law">법규·제도</a>
+<a href="#official">발표·단속</a>
+<a href="#rnd">원료·연구</a>
+<a href="#market">시장·해외</a>
+<a href="#marketing">마케팅</a>
+<a href="#ideas">제품기획</a>
+<a href="#sources">출처</a></nav>
+<section id="top3"><div class="sh"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></svg></span><h2>오늘 꼭 볼 3가지</h2></div><div class="top3">
+<div class="t3 anim" style="--i:0"><span class="n">1</span><span class="cat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg>마케팅</span><b>오메가3 &#x27;공포 마케팅&#x27; 법정제재</b><p>질병 예방을 내세운 홈쇼핑 4곳이 &#x27;주의&#x27;를 받아 방송 문안 점검이 시급합니다.</p></div>
+<div class="t3 anim" style="--i:1"><span class="n">2</span><span class="cat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l7 4V6l-7 4H4z"/><path d="M17.5 9a4 4 0 0 1 0 6"/></svg>발표·단속</span><b>단백질 식품 땅콩 미표시 회수</b><p>단백질 체중조절 식품이 땅콩 표시 누락으로 회수돼 알레르기 표시 재점검이 필요합니다.</p></div>
+<div class="t3 anim" style="--i:2"><span class="n">3</span><span class="cat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>법규·제도</span><b>건기식 기준·규격 의견 D-5</b><p>간 주의 원료 혼합 금지 등 개정안 의견을 12/23까지 내야 합니다.</p></div>
+</div></section>
+<section id="due"><div class="sh"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h2>마감 타임라인</h2><span class="count">13건</span></div>
+<div class="panel"><div class="axis">
+<span style="left:0.0%">오늘</span>
+<span style="left:15.4%">60일</span>
+<span style="left:30.8%">120일</span>
+<span style="left:46.2%">180일</span>
+<span style="left:61.5%">240일</span>
+<span style="left:76.9%">300일</span>
+<span style="left:92.3%">360일</span>
+</div><div class="tl">
+<div class="tl-row anim" style="--i:0"><div class="tl-top"><span class="l">식품·축산물 해썹(HACCP) 인증기준 개정안 의견</span><span class="d">12/22(화) 의견 마감</span></div>
+<div class="track " title="12/22(화) · 의견 마감 · 식품·축산물 해썹(HACCP) 인증기준 개정안 의견"><div class="fill grow" style="width:1.0%;--i:0"><b>D-4</b></div></div></div>
+<div class="tl-row anim" style="--i:1"><div class="tl-top"><span class="l">건강기능식품 기준·규격 개정안 의견</span><span class="d">12/23(수) 의견 마감</span></div>
+<div class="track " title="12/23(수) · 의견 마감 · 건강기능식품 기준·규격 개정안 의견"><div class="fill grow" style="width:1.3%;--i:1"><b>D-5</b></div></div></div>
+<div class="tl-row anim" style="--i:2"><div class="tl-top"><span class="l">공정위 온라인 상품정보 고시(알약형 식품 문구) 의견</span><span class="d">12/28(월) 의견 마감</span></div>
+<div class="track " title="12/28(월) · 의견 마감 · 공정위 온라인 상품정보 고시(알약형 식품 문구) 의견"><div class="fill grow" style="width:2.6%;--i:2"><b>D-10</b></div></div></div>
+<div class="tl-row anim" style="--i:3"><div class="tl-top"><span class="l">GMP 운영 규정 개정안(스마트GMP·우수업소 면제) 의견</span><span class="d">12/31(목) 의견 마감</span></div>
+<div class="track " title="12/31(목) · 의견 마감 · GMP 운영 규정 개정안(스마트GMP·우수업소 면제) 의견"><div class="fill grow" style="width:3.3%;--i:3"><b>D-13</b></div></div></div>
+<div class="tl-row anim" style="--i:4"><div class="tl-top"><span class="l">건기식법 GMO 표시·GMO 완전표시제(당류·식용유지)</span><span class="d">12/31(목) 시행</span></div>
+<div class="track " title="12/31(목) · 시행 · 건기식법 GMO 표시·GMO 완전표시제(당류·식용유지)"><div class="fill grow" style="width:3.3%;--i:4"><b>D-13</b></div></div></div>
+<div class="tl-row anim" style="--i:5"><div class="tl-top"><span class="l">2027년 재평가 대상 원료 10종 안전성·기능성 자료</span><span class="d">12/31(목) 제출 기한</span></div>
+<div class="track " title="12/31(목) · 제출 기한 · 2027년 재평가 대상 원료 10종 안전성·기능성 자료"><div class="fill grow" style="width:3.3%;--i:5"><b>D-13</b></div></div></div>
+<div class="tl-row anim" style="--i:6"><div class="tl-top"><span class="l">美 FDA 식품시설 등록 2년 주기 갱신</span><span class="d">12/31(목) 제출 기한</span></div>
+<div class="track " title="12/31(목) · 제출 기한 · 美 FDA 식품시설 등록 2년 주기 갱신"><div class="fill grow" style="width:3.3%;--i:6"><b>D-13</b></div></div></div>
+<div class="tl-row anim" style="--i:7"><div class="tl-top"><span class="l">가르시니아 음주 주의 문구(1/1 제조분부터)</span><span class="d">1/1(금) 시행</span></div>
+<div class="track " title="1/1(금) · 시행 · 가르시니아 음주 주의 문구(1/1 제조분부터)"><div class="fill grow" style="width:3.6%;--i:7"><b>D-14</b></div></div></div>
+<div class="tl-row anim" style="--i:8"><div class="tl-top"><span class="l">건기식법 시행규칙 개정안(스마트GMP·이력추적) 의견</span><span class="d">1/4(월) 의견 마감</span></div>
+<div class="track " title="1/4(월) · 의견 마감 · 건기식법 시행규칙 개정안(스마트GMP·이력추적) 의견"><div class="fill grow" style="width:4.4%;--i:8"><b>D-17</b></div></div></div>
+<div class="tl-row anim" style="--i:9"><div class="tl-top"><span class="l">수입식품법 시행규칙 개정안(건기식 서류 보관 삭제) 의견</span><span class="d">1/6(수) 의견 마감</span></div>
+<div class="track " title="1/6(수) · 의견 마감 · 수입식품법 시행규칙 개정안(건기식 서류 보관 삭제) 의견"><div class="fill grow" style="width:4.9%;--i:9"><b>D-19</b></div></div></div>
+<div class="tl-row anim" style="--i:10"><div class="tl-top"><span class="l">美 FDA NAC 식이보충제 허용 제안 규칙 의견</span><span class="d">1/19(화) 의견 마감</span></div>
+<div class="track far" title="1/19(화) · 의견 마감 · 美 FDA NAC 식이보충제 허용 제안 규칙 의견"><div class="fill grow" style="width:8.2%;--i:10"><b>D-32</b></div></div></div>
+<div class="tl-row anim" style="--i:11"><div class="tl-top"><span class="l">막대형 젤리 너비·정제·캡슐 일반식품 기준 개정안 의견</span><span class="d">1/29(금) 의견 마감</span></div>
+<div class="track far" title="1/29(금) · 의견 마감 · 막대형 젤리 너비·정제·캡슐 일반식품 기준 개정안 의견"><div class="fill grow" style="width:10.8%;--i:11"><b>D-42</b></div></div></div>
+<div class="tl-row anim" style="--i:12"><div class="tl-top"><span class="l">알레르기 유발물질 표시대상 26종 확대</span><span class="d">1/1(토) 시행</span></div>
+<div class="track far" title="1/1(토) · 시행 · 알레르기 유발물질 표시대상 26종 확대"><div class="fill grow" style="width:97.2%;--i:12"><b>D-379</b></div></div></div>
+</div>
+<p class="note">막대 길이 = 오늘부터 마감까지 남은 날. 빨간 막대는 30일 이내.</p></div>
+</section>
+<section id="dist"><div class="sh"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></svg></span><h2>분야별 한눈에</h2><span class="count">총 12건</span></div><div class="panel">
+<div class="legend"><span><i style="background:var(--c-off)"></i>공식 발표</span><span><i style="background:var(--c-press)"></i>언론 보도</span><span><i style="background:var(--c-sns)"></i>SNS·확인필요</span></div><div class="dist">
+<a href="#law"><span>법규·제도</span><span class="bar"><i class="off grow" style="width:33.3%;--i:0" title="법규·제도 · 공식 1건"></i><i class="press grow" style="width:33.3%;--i:0" title="법규·제도 · 언론 1건"></i></span><span class="c">2건</span></a>
+<a href="#official"><span>발표·단속</span><span class="bar"><i class="off grow" style="width:33.3%;--i:1" title="발표·단속 · 공식 1건"></i><i class="press grow" style="width:33.3%;--i:1" title="발표·단속 · 언론 1건"></i></span><span class="c">2건</span></a>
+<a href="#rnd"><span>원료·연구</span><span class="bar"><i class="press grow" style="width:100.0%;--i:2" title="원료·연구 · 언론 3건"></i></span><span class="c">3건</span></a>
+<a href="#market"><span>시장·해외</span><span class="bar"><i class="off grow" style="width:33.3%;--i:3" title="시장·해외 · 공식 1건"></i><i class="press grow" style="width:66.7%;--i:3" title="시장·해외 · 언론 2건"></i></span><span class="c">3건</span></a>
+<a href="#marketing"><span>마케팅</span><span class="bar"><i class="press grow" style="width:66.7%;--i:4" title="마케팅 · 언론 2건"></i></span><span class="c">2건</span></a>
+</div></div></section>
+<section id="law"><div class="sh"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><h2>법규·제도</h2><span class="count">2건</span></div>
+<article class="item anim" style="--i:0"><div class="tags"><span class="tag off">공식</span>
+<span class="tag flag">예고 단계</span>
+<span class="tag flag">의견 마감 12/23</span>
+<span class="date">2026-10-23 발표</span>
+</div><h3>건기식 기준·규격 개정안, 의견 D-5</h3>
+<p class="lead">원료 혼합 제한과 부원료 사용량 강화를 담은 개정안 의견 접수가 곧 끝납니다.</p>
+<div class="meter">
+<span class="lv" data-l="3"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>매우 중요</b></span>
+<span class="who"><span>기획</span><span>품질·RA</span></span>
+</div>
+<ul class="pts"><li>간 주의 문구 원료끼리 혼합 금지 신설</li><li>부원료로 쓴 기능성 원료, 일일섭취량 30% 미만</li><li>프로바이오틱스 섭취량 상한 삭제(1억 CFU 이상)</li><li>영양성분 원료 3종 추가</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>부원료로 기능성 원료를 많이 넣은 고객사 처방을 골라, 30% 기준에 걸리는지 미리 계산해 두세요.</div></div>
+<div class="links"><a href="http://www.kfdn.co.kr/73707" target="_blank" rel="noopener">식약일보 기사</a></div>
+</article>
+<article class="item anim" style="--i:1"><div class="tags"><span class="tag press">언론</span>
+<span class="tag flag">예고 단계</span>
+<span class="tag flag">의견 마감 12/31</span>
+<span class="date">2026-12-11 행정예고</span>
+</div><h3>스마트GMP면 다음 해 평가 서류로</h3>
+<p class="lead">자동·디지털 기록 체계를 갖춘 공장은 다음 연도 GMP 평가를 서류로 받을 수 있게 됩니다.</p>
+<div class="meter">
+<span class="lv" data-l="2"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>중요</b></span>
+<span class="who"><span>생산</span><span>품질·RA</span></span>
+</div>
+<ul class="pts"><li>공고 제2026-593호, GMP 운영 규정 개정안</li><li>적용업체는 자료 요구 후 1개월 내 자체평가 제출</li><li>평가 90% 이상이면 우수영업소, 이듬해 평가 면제</li><li>재가공 정의 신설, 압축공기·윤활제 관리 보완</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>현재 쓰는 전자 기록·자동 모니터링 설비가 스마트GMP 요건에 드는지 점검해 내년 평가 부담을 줄이세요.</div></div>
+<div class="links"><a href="https://www.medipana.com/news/articleView.html?idxno=424014" target="_blank" rel="noopener">메디파나뉴스 기사</a></div>
+</article>
+<p class="note">건기식법 시행규칙(1/4)·막대형 젤리 기준(1/29) 의견 마감은 아래 일정표를 참고하세요.</p>
+</section>
+<section id="official"><div class="sh"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l7 4V6l-7 4H4z"/><path d="M17.5 9a4 4 0 0 1 0 6"/></svg></span><h2>발표·단속</h2><span class="count">2건</span></div>
+<article class="item anim" style="--i:0"><div class="tags"><span class="tag off">공식</span>
+<span class="tag flag">회수</span>
+<span class="date">2026-12-17 발표</span>
+</div><h3>단백질 체중조절식품, 땅콩 미표시 회수</h3>
+<p class="lead">땅콩을 쓰고도 알레르기 표시를 빠뜨린 단백질 제품이 회수됩니다.</p>
+<div class="meter">
+<span class="lv" data-l="2"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>중요</b></span>
+<span class="who"><span>품질·RA</span><span>생산</span></span>
+</div>
+<ul class="pts"><li>유형: 체중조절용 조제식품, 200g(40g×5개입)</li><li>소비기한 2028-03-10, 1만 6,056개 생산</li><li>알레르기 물질은 양과 관계없이 모두 표시해야 함</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>맛 원료(초코·견과 페이스트 등)에 숨은 알레르기 성분까지 원료 규격서로 확인하고 표시안을 다시 대조하세요.</div></div>
+<div class="links"><a href="https://www.mfds.go.kr/brd/m_99/view.do?seq=50615" target="_blank" rel="noopener">식약처 보도참고자료</a><a href="https://www.foodtoday.or.kr/news/article.html?no=210731" target="_blank" rel="noopener">푸드투데이 기사</a></div>
+</article>
+<article class="item anim" style="--i:1"><div class="tags"><span class="tag press">언론</span>
+<span class="date">2026-12-15 보도</span>
+</div><h3>&quot;많이 먹으면 탈 난다&quot; 섭취량 안내서</h3>
+<p class="lead">식품안전정보원이 이상사례 사례로 일일섭취량 준수를 알리는 자료집을 냈습니다.</p>
+<div class="meter">
+<span class="lv" data-l="1"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>참고</b></span>
+<span class="who"><span>마케팅</span><span>기획</span></span>
+</div>
+<ul class="pts"><li>「건강기능식품 이상사례정보 Vigilinfo 2026」 발간</li><li>일일섭취량·의약품 병용 주의·이상 시 대처 안내</li><li>구매 전 원료·섭취방법·주의사항 확인 당부</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>상세페이지에 1일 섭취량과 중복 섭취 주의를 눈에 띄게 넣으면 신뢰도와 민원 대응에 도움이 됩니다.</div></div>
+<div class="links"><a href="http://www.kfdn.co.kr/74312" target="_blank" rel="noopener">식약일보 기사</a></div>
+</article>
+</section>
+<section id="rnd"><div class="sh"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.5 15h9"/></svg></span><h2>원료·연구</h2><span class="count">3건</span></div>
+<article class="item anim" style="--i:0"><div class="tags"><span class="tag press">언론</span>
+<span class="tag flag">결과 발표 예정</span>
+<span class="date">2026-12-14 보도</span>
+</div><h3>히알루론산 등 9종 재평가 결과 연말 발표</h3>
+<p class="lead">고시형 히알루론산·홍경천추출물을 포함한 9종의 재평가 결과가 연말에 나옵니다.</p>
+<div class="meter">
+<span class="lv" data-l="2"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>중요</b></span>
+<span class="who"><span>기획</span><span>품질·RA</span></span>
+</div>
+<ul class="pts"><li>정기 6종: 히알루론산·홍경천추출물(고시형) 등</li><li>수시 3종: 강황·그린커피빈 추출물 등(개별인정형)</li><li>2017년 이후 91개 중 90개 원료 관리 강화</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>히알루론산·홍경천 제품을 만드는 고객사에 섭취량·주의 문구 변경 가능성을 알리고 포장 재고를 조절하세요.</div></div>
+<div class="links"><a href="https://www.k-health.com/news/articleView.html?idxno=102839" target="_blank" rel="noopener">헬스경향 기사</a></div>
+</article>
+<article class="item anim" style="--i:1"><div class="tags"><span class="tag press">언론</span>
+<span class="tag flag">제출 기한 12/31</span>
+<span class="date">2026-08-24 공고</span>
+</div><h3>2027년 재평가 10종, 자료 제출 D-13</h3>
+<p class="lead">빌베리추출물 등 내년 재평가 대상 원료의 자료 제출이 연말에 마감됩니다.</p>
+<div class="meter">
+<span class="lv" data-l="1"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>참고</b></span>
+<span class="who"><span>품질·RA</span></span>
+</div>
+<ul class="pts"><li>고시형 빌베리추출물 + 개별인정형 9종</li><li>최초 인정 때 자료는 인정 안 됨, 새 자료 필요</li><li>2027년 12월 심의 후 최종 결과 공개</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>빌베리 제품 고객사는 원료사가 자료를 내는지 확인하고, 결과에 따라 문구가 바뀔 수 있음을 알려 두세요.</div></div>
+<div class="links"><a href="https://www.k-health.com/news/articleView.html?idxno=102839" target="_blank" rel="noopener">헬스경향 기사</a></div>
+</article>
+<article class="item anim" style="--i:2"><div class="tags"><span class="tag press">언론</span>
+<span class="tag flag">개별인정형</span>
+<span class="tag flag">추진 단계</span>
+<span class="date">2026-12-14 보도</span>
+</div><h3>아쉬아간다, 간 안전성 재평가 추진</h3>
+<p class="lead">해외 간 손상 연구 보도에 따라 식약처가 내년 아쉬아간다 재평가를 추진합니다.</p>
+<div class="meter">
+<span class="lv" data-l="1"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>참고</b></span>
+<span class="who"><span>기획</span></span>
+</div>
+<ul class="pts"><li>식약처, 내년 재평가 대상으로 추진 발표</li><li>국내 이상사례 중 간 독성 보고는 없었음</li><li>개별인정형 원료(회사가 직접 인정받은 원료)</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>우리가 쓰지 않는 원료지만, 스트레스·수면 기획은 고시형·일반식품 원료로 잡는 편이 안전합니다.</div></div>
+<div class="links"><a href="https://www.k-health.com/news/articleView.html?idxno=102839" target="_blank" rel="noopener">헬스경향 기사</a></div>
+</article>
+</section>
+<section id="market"><div class="sh"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><h2>시장·해외</h2><span class="count">3건</span></div>
+<article class="item anim" style="--i:0"><div class="tags"><span class="tag press">언론</span>
+<span class="tag flag">협회 추정치</span>
+<span class="date">2026-12-10 보도</span>
+</div><h3>건기식 시장 6.1조, 2년째 소폭 감소</h3>
+<p class="lead">구매 가구는 늘었지만 선물 수요가 줄며 시장이 0.7% 작아졌습니다.</p>
+<div class="meter">
+<span class="lv" data-l="2"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>중요</b></span>
+<span class="who"><span>영업</span><span>기획</span></span>
+</div>
+<ul class="pts"><li>2026년 6조 1,280억 원(전년 6조 1,687억 원)</li><li>선물 시장 1조 4,162억 원, 3.8% 감소</li><li>구매경험률 82.7%, 가구당 연 33만 4,384원</li><li>해외직구 경험률 31.4%(2.3%p 하락)</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>선물보다 &#x27;내가 먹는&#x27; 소용량·가성비 구성이 유리하니, 30일분·소포장 제안을 늘리세요.</div></div>
+<div class="links"><a href="https://www.foodtoday.or.kr/news/article.html?no=210534" target="_blank" rel="noopener">푸드투데이 기사</a></div>
+</article>
+<article class="item anim" style="--i:1"><div class="tags"><span class="tag press">언론</span>
+<span class="tag flag">협회 추정치</span>
+<span class="date">2026-12-10 보도</span>
+</div><h3>마그네슘 41%·오메가3 15% 늘어</h3>
+<p class="lead">홍삼·비타민은 줄고 마그네슘·오메가3·유산균이 성장했습니다.</p>
+<div class="meter">
+<span class="lv" data-l="2"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>중요</b></span>
+<span class="who"><span>영업</span><span>기획</span></span>
+</div>
+<ul class="pts"><li>홍삼 9,315억 원(-3.0%), 1위 유지</li><li>프로바이오틱스 7,626억 원(+3.3%)</li><li>오메가3 4,064억 원(+15.1%), 마그네슘 815억 원(+41.0%)</li><li>구매 이유 1위 피로회복 44.7%</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>성장 품목(마그네슘·오메가3)과 피로 관련 영양소 제안서를 영업 기본 자료로 준비하세요.</div></div>
+<div class="links"><a href="https://www.foodtoday.or.kr/news/article.html?no=210534" target="_blank" rel="noopener">푸드투데이 기사</a></div>
+</article>
+<article class="item anim" style="--i:2"><div class="tags"><span class="tag off">공식</span>
+<span class="tag flag">제안 단계</span>
+<span class="tag flag">의견 마감 1/19</span>
+<span class="date">2026-11-16 발표</span>
+</div><h3>美 FDA, NAC 보충제 허용 추진</h3>
+<p class="lead">미국이 의약품 성분 NAC를 식이보충제로 다시 허용하는 규칙을 제안했습니다.</p>
+<div class="meter">
+<span class="lv" data-l="1"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>참고</b></span>
+<span class="who"><span>기획</span></span>
+</div>
+<ul class="pts"><li>NAC 제품 식이보충제 인정 제안 규칙</li><li>의견 제출 2027-01-19까지</li><li>국내에서는 여전히 의약품 성분</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>국내 제조·판매는 불가하니 고객사 문의 시 &#x27;미국 한정 변화&#x27;임을 분명히 안내하세요.</div></div>
+<div class="links"><a href="https://www.fda.gov/food/news-events-hfp/hfp-constituent-updates" target="_blank" rel="noopener">FDA 공지 목록</a></div>
+</article>
+</section>
+<section id="marketing"><div class="sh"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg></span><h2>마케팅</h2><span class="count">2건</span></div>
+<article class="item anim" style="--i:0"><div class="tags"><span class="tag press">언론</span>
+<span class="tag flag">법정제재</span>
+<span class="date">2026-12-07 보도</span>
+</div><h3>오메가3 &#x27;공포 마케팅&#x27; 홈쇼핑 제재</h3>
+<p class="lead">심혈관 질환 불안을 자극한 오메가3 판매방송에 홈쇼핑 4곳이 &#x27;주의&#x27;를 받았습니다.</p>
+<div class="meter">
+<span class="lv" data-l="3"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>매우 중요</b></span>
+<span class="who"><span>마케팅</span><span>영업</span></span>
+</div>
+<ul class="pts"><li>방미심위 12/7 전체회의, 4곳 주의·1곳 권고</li><li>&quot;심혈관 질환 36% 예방&quot; 등 질병 예방 표방</li><li>인정 기능성은 혈행·혈중 중성지질 개선뿐</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>고객사 방송·숏폼 대본에서 질병명·위험률 수치·막힌 혈관 모형 사용을 빼고 인정 문구만 쓰게 하세요.</div></div>
+<div class="links"><a href="https://zdnet.co.kr/view/?no=20261207175825" target="_blank" rel="noopener">ZDNet Korea 기사</a></div>
+</article>
+<article class="item anim" style="--i:1"><div class="tags"><span class="tag press">언론</span>
+<span class="tag flag">안내서</span>
+<span class="date">2026-12-01 발표</span>
+</div><h3>AI 가짜 의사 광고도 부당광고 사례로</h3>
+<p class="lead">식약처가 식품 부당광고 판단기준과 위반 사례를 담은 가이드라인을 배포했습니다.</p>
+<div class="meter">
+<span class="lv" data-l="2"><span class="bars"><i></i><i></i><i></i></span>영향도 <b>중요</b></span>
+<span class="who"><span>마케팅</span><span>영업</span></span>
+</div>
+<ul class="pts"><li>「식품등의 부당한 표시·광고 가이드라인」</li><li>AI로 만든 의사 이미지·음성 추천도 위반 사례</li><li>일반식품의 건기식 오인·다이어트 효과 표현 등</li></ul>
+<div class="impact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><div><strong>우리에게 의미</strong>일반식품 고객사의 상세페이지·광고 소재를 가이드라인 사례와 대조해 위험 표현을 미리 고치세요.</div></div>
+<div class="links"><a href="https://www.kpanews.co.kr/news/articleView.html?idxno=550386" target="_blank" rel="noopener">약사공론 기사</a></div>
+</article>
+</section>
+<section id="ideas"><div class="sh"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></span><h2>제품기획 아이디어</h2><span class="count">3건</span></div>
+<p class="note">국내 사용 가능 원료와 소비기한 비교 제품이 있는 구성으로만 잡은 기획안입니다.</p>
+<article class="item anim" style="--i:0"><div class="tags">
+<span class="tag off">근거 · 프로틴바 검색 급증, 단백질 식품 알레르기 미표시 회수</span>
+</div><h3>단백질 젤리스틱 20g 30포(일반식품)</h3><dl class="idea-grid">
+<div class="wide"><dt>콘셉트</dt><dd>바 대신 짜 먹는 단백질 젤리스틱, 알레르기 표시를 앞면에 크게 넣어 신뢰 강조</dd></div>
+<div class=""><dt>타깃</dt><dd>운동하는 20~40대, 식사 대용 간식을 찾는 직장인</dd></div>
+<div class=""><dt>제형</dt><dd>젤리스틱(15~20g)</dd></div>
+<div class="wide"><dt>핵심 원료</dt><dd>분리유청단백, 콜라겐 펩타이드(일반 식품 원료)</dd></div>
+<div class="mkt wide"><dt>시장 근거</dt><dd>&#x27;프로틴바&#x27; 네이버 월 검색 9,600회, 전년 동월 대비 +220%, 매년 2·3·4월 최고(다만 쇼핑 클릭은 전년 대비 -29%)</dd></div>
+<div class=""><dt>원료 수급</dt><dd>일반 식품 원료로 유청단백·콜라겐 펩타이드 국내외 원료사 상시 공급</dd></div>
+<div class=""><dt>소비기한</dt><dd>단백질 젤리스틱 일반식품 시판 제품 다수(스틱 파우치·실온 보관)</dd></div>
+<div class="wide"><dt>기능성 문구</dt><dd>없음(일반식품, 기능성 표시 불가)</dd></div>
+<div class="warn wide"><dt>규제 주의</dt><dd>우유(유청)·대두 등 알레르기 표시 필수, 맛 원료의 견과류 혼입 여부 확인. &#x27;다이어트·근육 증가&#x27; 효과 표현과 건기식 오인 표현 금지, 제품명에 &#x27;일반식품&#x27; 표기</dd></div>
+</dl></article>
+<article class="item anim" style="--i:1"><div class="tags">
+<span class="tag off">근거 · 작두콩차 겨울 성수기, 차 수요를 휴대형 환으로 전환</span>
+</div><h3>작두콩 소환 스틱 30포(일반식품)</h3><dl class="idea-grid">
+<div class="wide"><dt>콘셉트</dt><dd>우려 마시는 작두콩차 대신 물 없이 간편하게 먹는 볶은 작두콩 환 스틱</dd></div>
+<div class=""><dt>타깃</dt><dd>40~60대, 겨울철 차를 즐기는 직장인·부모님 선물 구매자</dd></div>
+<div class=""><dt>제형</dt><dd>소환(용기·스틱)</dd></div>
+<div class="wide"><dt>핵심 원료</dt><dd>볶은 작두콩 분말(일반 식품 원료), 결합제로 곡물 분말</dd></div>
+<div class="mkt wide"><dt>시장 근거</dt><dd>&#x27;작두콩차&#x27; 네이버 월 검색 2.4만 회, 전년 동월 대비 -17%, 계절지수 128(평소보다 28% 높음), 매년 1·10·11월 최고</dd></div>
+<div class=""><dt>원료 수급</dt><dd>일반 식품 원료로 국산 작두콩 분말 국내 원료사 공급 가능, 원산지 증빙 확보</dd></div>
+<div class=""><dt>소비기한</dt><dd>작두콩 환 일반식품 시판 제품 다수(스틱 포장·실온 보관)</dd></div>
+<div class="wide"><dt>기능성 문구</dt><dd>없음(일반식품, 기능성 표시 불가)</dd></div>
+<div class="warn wide"><dt>규제 주의</dt><dd>검색량이 전년보다 줄어 겨울 시즌 한정 판매 권장. &#x27;비염·코 건강·염증 완화&#x27; 등 질병·효능 표현 금지, 제품명에 &#x27;일반식품&#x27; 표기</dd></div>
+</dl></article>
+<article class="item anim" style="--i:2"><div class="tags">
+<span class="tag off">근거 · 구매 이유 1위 &#x27;피로회복&#x27;, 복합제 비타민 함량 미달 회수</span>
+</div><h3>비타민B 컴플렉스 정제 60일분</h3><dl class="idea-grid">
+<div class="wide"><dt>콘셉트</dt><dd>B1·B2·B6·B12 기본 조합을 1일 1정, 60일분 가성비로 구성하고 소비기한 말 함량 보증을 강조</dd></div>
+<div class=""><dt>타깃</dt><dd>연말·연초 업무가 많은 30~50대 직장인, 개인 섭취용 구매자</dd></div>
+<div class=""><dt>제형</dt><dd>정제(코팅 포함)</dd></div>
+<div class="wide"><dt>핵심 원료</dt><dd>비타민B1, 비타민B2, 비타민B6, 비타민B12(영양성분 고시형 원료)</dd></div>
+<div class="mkt wide"><dt>시장 근거</dt><dd>&#x27;비타민B&#x27; 네이버 월 검색 3.6만 회, 전년 동월 대비 -9%, 쇼핑 계절지수 123(평소보다 23% 높음), 매년 1·3·4월 최고</dd></div>
+<div class=""><dt>원료 수급</dt><dd>고시형 영양성분 원료로 국내외 원료사 상시 공급</dd></div>
+<div class=""><dt>소비기한</dt><dd>비타민B 복합 정제 병·PTP 포장 시판 제품 다수</dd></div>
+<div class="wide"><dt>기능성 문구</dt><dd>탄수화물과 에너지 대사에 필요(B1) / 체내 에너지 생성에 필요(B2) / 단백질 및 아미노산 이용에 필요(B6) / 정상적인 엽산 대사에 필요(B12)</dd></div>
+<div class="warn wide"><dt>규제 주의</dt><dd>&#x27;피로회복&#x27; 표현은 인정 문구가 아니므로 쓰지 않음. B6 등 열·습기에 약한 비타민은 과량 투입(오버리지)과 코팅으로 소비기한 말 함량 확보(최근 B6 함량 미달 회수 참고)</dd></div>
+</dl></article>
+</section>
+<section id="sources"><details class="src"><summary>참고한 출처 10곳 보기</summary><ol>
+<li><a href="http://www.kfdn.co.kr/73707" target="_blank" rel="noopener">식약일보 - 건강기능식품 기준 및 규격 개정안 행정예고 (2026-10-23)</a></li>
+<li><a href="https://www.medipana.com/news/articleView.html?idxno=424014" target="_blank" rel="noopener">메디파나뉴스 - 건기식 공장도 디지털 전환, 스마트 GMP 제도화 (2026-12-14)</a></li>
+<li><a href="https://www.mfds.go.kr/brd/m_99/view.do?seq=50615" target="_blank" rel="noopener">식약처 - 알레르기 유발물질 미표시 체중조절용 조제식품 회수 (2026-12-17)</a></li>
+<li><a href="https://www.foodtoday.or.kr/news/article.html?no=210731" target="_blank" rel="noopener">푸드투데이 - 프로틴 피스타치오 초코 회수, 땅콩 알레르기 표시 누락 (2026-12-17)</a></li>
+<li><a href="http://www.kfdn.co.kr/74312" target="_blank" rel="noopener">식약일보 - 건기식 많이 먹으면 탈 난다, 일일섭취량 확인해야 (2026-12-15)</a></li>
+<li><a href="https://www.k-health.com/news/articleView.html?idxno=102839" target="_blank" rel="noopener">헬스경향 - 히알루론산·강황 등 건기식 원료 9종 연말 재평가 결과 (2026-12-14)</a></li>
+<li><a href="https://www.foodtoday.or.kr/news/article.html?no=210534" target="_blank" rel="noopener">푸드투데이 - 2026 건강기능식품 결산, 홍삼·비타민 주춤 오메가3·마그네슘 약진 (2026-12-10)</a></li>
+<li><a href="https://www.fda.gov/food/news-events-hfp/hfp-constituent-updates" target="_blank" rel="noopener">FDA - HFP Constituent Updates, NAC 제안 규칙 (2026-11-16)</a></li>
+<li><a href="https://zdnet.co.kr/view/?no=20261207175825" target="_blank" rel="noopener">ZDNet Korea - 오메가3 홈쇼핑 4곳 공포 마케팅 법정제재 (2026-12-07)</a></li>
+<li><a href="https://www.kpanews.co.kr/news/articleView.html?idxno=550386" target="_blank" rel="noopener">약사공론 - 식약처, 건기식 부당광고 판단기준 제시 (2026-12-01)</a></li>
+</ol></details>
+<p class="note">식약처 건강기능식품 부당광고 적발 발표는 최근 7일 새 소식이 없었습니다.</p>
+<p class="note">일본 기능성표시식품 경고 문구·GMP 의무화는 2026-09-01 시행분으로 확인돼 새 소식에서 뺐습니다.</p>
+<p class="note">2027년 재평가 항목은 헬스경향 기사와 검색 결과로 확인했고, 다른 원문 기사는 열어 보지 않아 링크에서 뺐습니다.</p>
+</section>
+<footer>정보 제공 목적이며 법률 자문이 아닙니다.<br>행정예고 내용은 확정 전 변경될 수 있습니다.</footer>
+</div><script>
+(function(){
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var end = parseInt(el.getAttribute('data-count'),10); if (!(end>0)) return;
+    var t0 = null, dur = 900;
+    function step(t){ if(!t0) t0=t; var p=Math.min(1,(t-t0)/dur); el.textContent = Math.round(end*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
+    el.textContent = '0'; requestAnimationFrame(step);
+  });
+})();
+</script></body></html>
